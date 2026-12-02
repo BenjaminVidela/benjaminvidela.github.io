@@ -1,11 +1,65 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <title>V1DELA Studios</title>
-  <meta http-equiv="refresh" content="0; url=https://benjaminvidela.github.io/enlace-privacidad/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V1DELA Studios</title>
+<meta name="description" content="V1DELA Studios — juegos para celular. Stardust Sweep y Enlace.">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#eef2ff;
+    background:radial-gradient(ellipse at 50% -10%,#3b2a7a 0%,#161033 45%,#07060f 100%) fixed;
+    display:flex;flex-direction:column;align-items:center;padding:56px 20px 40px}
+  header{text-align:center;margin-bottom:40px}
+  h1{font-size:clamp(34px,7vw,56px);font-weight:900;letter-spacing:.04em;
+    background:linear-gradient(180deg,#fff 30%,#ffd45c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  header p{margin-top:8px;color:#b9b6e0;font-size:17px}
+  main{width:100%;max-width:720px;display:grid;gap:18px}
+  .game{display:flex;gap:20px;align-items:center;padding:20px;border-radius:22px;
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  .icon{width:96px;height:96px;flex:none;border-radius:22px;box-shadow:0 6px 16px rgba(0,0,0,.45)}
+  .icon.txt{display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:900;color:#fff;
+    background:linear-gradient(135deg,#2ec5ff,#6a5cff)}
+  h2{font-size:24px;font-weight:800}
+  .game p{color:#c9c6ec;margin:4px 0 12px;font-size:15px;line-height:1.4}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{font-weight:700;font-size:14px;text-decoration:none;padding:8px 14px;border-radius:12px;color:#1b1340;background:#ffd45c}
+  .links a.sec{background:rgba(255,255,255,.12);color:#eef2ff}
+  footer{margin-top:auto;padding-top:48px;color:#8e8ab8;font-size:14px;text-align:center}
+  footer a{color:#c9c6ec}
+  @media(max-width:480px){.game{flex-direction:column;text-align:center}.links{justify-content:center}}
+</style>
 </head>
 <body>
-  <p>V1DELA Studios — <a href="https://benjaminvidela.github.io/enlace-privacidad/">Política de privacidad de Enlace</a></p>
+<header>
+  <h1>V1DELA STUDIOS</h1>
+  <p>Juegos para celular · Games for mobile</p>
+</header>
+<main>
+  <section class="game">
+    <img class="icon" src="img/stardust_sweep.png" alt="Ícono de Stardust Sweep">
+    <div>
+      <h2>Stardust Sweep</h2>
+      <p>Limpia planetas, junta polvo estelar y arma tu equipo de robots.</p>
+      <div class="links">
+        <a class="sec" href="stardust-sweep/privacidad/">Política de privacidad</a>
+      </div>
+    </div>
+  </section>
+  <section class="game">
+    <div class="icon txt" aria-hidden="true">E</div>
+    <div>
+      <h2>Enlace</h2>
+      <p>Puzzle de conectar puntos. Relajante y adictivo.</p>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.v1delastudios.enlace">Google Play</a>
+        <a class="sec" href="enlace-privacidad/">Política de privacidad</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  Contacto: <a href="mailto:v1delastudios@gmail.com">v1delastudios@gmail.com</a><br>© 2026 V1DELA Studios
+</footer>
 </body>
 </html>
